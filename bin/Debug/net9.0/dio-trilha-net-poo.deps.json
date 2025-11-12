@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "dio-trilha-net-poo/1.0.0": {
+        "runtime": {
+          "dio-trilha-net-poo.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "dio-trilha-net-poo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

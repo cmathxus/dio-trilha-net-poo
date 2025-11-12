@@ -1,0 +1,14 @@
+D:\projects\dio\dio-trilha-net-poo\bin\Debug\net9.0\dio-trilha-net-poo.exe
+D:\projects\dio\dio-trilha-net-poo\bin\Debug\net9.0\dio-trilha-net-poo.deps.json
+D:\projects\dio\dio-trilha-net-poo\bin\Debug\net9.0\dio-trilha-net-poo.runtimeconfig.json
+D:\projects\dio\dio-trilha-net-poo\bin\Debug\net9.0\dio-trilha-net-poo.dll
+D:\projects\dio\dio-trilha-net-poo\bin\Debug\net9.0\dio-trilha-net-poo.pdb
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.AssemblyInfoInputs.cache
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.AssemblyInfo.cs
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.csproj.CoreCompileInputs.cache
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.dll
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\refint\dio-trilha-net-poo.dll
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.pdb
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\dio-trilha-net-poo.genruntimeconfig.cache
+D:\projects\dio\dio-trilha-net-poo\obj\Debug\net9.0\ref\dio-trilha-net-poo.dll
